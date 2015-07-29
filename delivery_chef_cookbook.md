@@ -1,4 +1,3 @@
-# delivery_chef_cookbook
 Use the **delivery_chef_cookbook** resource to upload a single Chef cookbook to one or more Chef Servers. These Chef Servers are represented as instances of the `DeliverySugar::ChefServer` class. To create an instance of this class you need only provide it a path to a `knife.rb` file you have on disk. It is assumed that this `knife.rb` already exists functions independently of Delivery (meaning any client keys or encrypted_data_bag_secrets are correctly referenced). 
 
 ```ruby
